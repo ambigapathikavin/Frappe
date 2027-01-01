@@ -1,0 +1,25 @@
+{
+ "content": null,
+ "creation": "2027-01-01 00:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2027-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Personal AI",
+ "name": "personal-ai-hub",
+ "owner": "Administrator",
+ "page_name": "personal-ai-hub",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "All"
+  }
+ ],
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Personal AI Hub"
+}

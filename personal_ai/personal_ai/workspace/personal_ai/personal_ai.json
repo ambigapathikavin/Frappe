@@ -1,0 +1,72 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"header_hub\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Personal AI Platform</b></span>\",\"col\":12}},{\"id\":\"sc_hub\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Personal AI Hub\",\"col\":4}},{\"id\":\"sc_agents\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"AI Agents\",\"col\":4}},{\"id\":\"sc_providers\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"AI Provider Profiles\",\"col\":4}},{\"id\":\"header_domains\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>Domain Modules</b></span>\",\"col\":12}},{\"id\":\"sc_health_log\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Health Log\",\"col\":3}},{\"id\":\"sc_health_goal\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Health Goal\",\"col\":3}},{\"id\":\"sc_candidate\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Candidate Profile\",\"col\":3}},{\"id\":\"sc_job_app\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Job Application\",\"col\":3}}]",
+ "creation": "2027-01-01 00:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "sparkles",
+ "idx": 0,
+ "indicator_color": "blue",
+ "is_hidden": 0,
+ "label": "Personal AI",
+ "links": [],
+ "modified": "2027-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Personal AI",
+ "name": "Personal AI",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "restrict_to_domain": "",
+ "roles": [],
+ "sequence_id": 1.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "label": "Personal AI Hub",
+   "link_to": "personal-ai-hub",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "label": "AI Agents",
+   "link_to": "AI Agent",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "label": "AI Provider Profiles",
+   "link_to": "AI Provider Profile",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "label": "Health Log",
+   "link_to": "Health Log",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "label": "Health Goal",
+   "link_to": "Health Goal",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "label": "Candidate Profile",
+   "link_to": "Candidate Profile",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "label": "Job Application",
+   "link_to": "Job Application",
+   "type": "DocType"
+  }
+ ],
+ "title": "Personal AI"
+}

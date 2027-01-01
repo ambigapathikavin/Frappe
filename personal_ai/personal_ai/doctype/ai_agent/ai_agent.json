@@ -1,0 +1,121 @@
+{
+ "actions": [],
+ "autoname": "field:agent_code",
+ "creation": "2027-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "agent_code",
+  "agent_label",
+  "category",
+  "column_break_1",
+  "icon",
+  "context_doctype",
+  "is_active",
+  "is_builtin",
+  "section_break_prompt",
+  "description",
+  "system_prompt",
+  "starter_prompts"
+ ],
+ "fields": [
+  {
+   "fieldname": "agent_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Agent Code",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "agent_label",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Agent Label",
+   "reqd": 1
+  },
+  {
+   "default": "Custom",
+   "fieldname": "category",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Category"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "sparkles",
+   "fieldname": "icon",
+   "fieldtype": "Data",
+   "label": "Icon"
+  },
+  {
+   "description": "Optional DocType name for automatic user-scoped context injection on custom agents.",
+   "fieldname": "context_doctype",
+   "fieldtype": "Link",
+   "label": "Context DocType",
+   "options": "DocType"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Active"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_builtin",
+   "fieldtype": "Check",
+   "label": "Is Built-In",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_prompt",
+   "fieldtype": "Section Break",
+   "label": "Instructions"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "system_prompt",
+   "fieldtype": "Long Text",
+   "label": "System Prompt",
+   "reqd": 1
+  },
+  {
+   "description": "One starter prompt per line shown in the Personal AI Hub.",
+   "fieldname": "starter_prompts",
+   "fieldtype": "Small Text",
+   "label": "Starter Prompts"
+  }
+ ],
+ "links": [],
+ "modified": "2027-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Personal AI",
+ "name": "AI Agent",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "All"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "agent_label"
+}

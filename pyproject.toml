@@ -1,0 +1,23 @@
+[project]
+name = "personal_ai"
+authors = [
+    { name = "Kavin", email = "kavin@example.com" }
+]
+description = "Modular Personal AI platform for Frappe v15 with pluggable domain agents (Personal Health, Job Search, and more)."
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = [
+    "requests>=2.31.0"
+]
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.bench.frappe-dependencies]
+frappe = ">=15.0.0,<16.0.0"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"

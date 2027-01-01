@@ -1,0 +1,55 @@
+{
+ "actions": [],
+ "creation": "2027-01-01 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "default_provider",
+  "column_break_1",
+  "enable_context_injection",
+  "max_history_messages"
+ ],
+ "fields": [
+  {
+   "fieldname": "default_provider",
+   "fieldtype": "Link",
+   "label": "Default Provider Profile",
+   "options": "AI Provider Profile"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "description": "Allow domain agents (Health, Job Search, etc.) to include the current user's recent Frappe records as context.",
+   "fieldname": "enable_context_injection",
+   "fieldtype": "Check",
+   "label": "Enable Context Injection"
+  },
+  {
+   "default": "20",
+   "fieldname": "max_history_messages",
+   "fieldtype": "Int",
+   "label": "Max History Messages"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2027-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Personal AI",
+ "name": "Personal AI Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
